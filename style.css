@@ -1,0 +1,637 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+
+    background:
+        radial-gradient(
+            circle at top left,
+            rgba(255,120,120,0.35),
+            transparent 40%
+        ),
+
+        radial-gradient(
+            circle at bottom right,
+            rgba(255,80,80,0.30),
+            transparent 40%
+        ),
+
+        linear-gradient(
+            135deg,
+            #3A0000 0%,
+            #5E0000 35%,
+            #7A0000 70%,
+            #990000 100%
+        );
+
+    min-height:100vh;
+
+    color:#FFF8F2;
+
+    text-align:center;
+
+    padding:40px 40px 40px 380px;
+}
+
+/* ========================= */
+/* TAJUK HOTEL PREMIUM */
+/* ========================= */
+
+.hotel-title{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    margin-bottom:50px;
+}
+
+
+.hotel-title h1{
+
+    font-size:80px;
+
+    color:#FFF8F2;
+
+    text-shadow:
+        0 0 15px rgba(255,255,255,0.2),
+        0 0 25px rgba(212,175,55,0.4);
+
+    letter-spacing:3px;
+
+    margin:15px 0;
+
+    font-weight:bold;
+}
+
+.title-line{
+
+    width:700px;
+
+    max-width:90%;
+
+    height:4px;
+
+    border-radius:999px;
+
+    background:
+        linear-gradient(
+            90deg,
+            transparent,
+            #D4AF37,
+            #FFF8DC,
+            #D4AF37,
+            transparent
+        );
+
+    box-shadow:
+        0 0 10px rgba(212,175,55,0.5);
+}
+
+h2{
+    margin-bottom:15px;
+}
+
+.main-buttons{
+    margin-bottom:25px;
+}
+
+button{
+
+    background:
+    linear-gradient(
+        135deg,
+        #FF6B8A,
+        #E84A6A
+    );
+
+    border:none;
+
+    color:white;
+
+    padding:15px 30px;
+
+    margin:10px;
+
+    border-radius:14px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+button:hover{
+
+    transform:
+        translateY(-3px)
+        scale(1.05);
+
+    box-shadow:
+        0 10px 25px
+        rgba(255,107,138,0.45);
+}
+
+.hidden{
+    display:none;
+}
+
+#standard-options{
+    margin-top:20px;
+}
+
+#room-container{
+
+    max-width:1100px;
+
+    margin:auto;
+
+    margin-top:30px;
+}
+
+#viewer{
+
+    width:100%;
+
+    min-height:500px;
+}
+
+#viewer img,
+#viewer video{
+
+    width:100%;
+
+    max-height:500px;
+
+    object-fit:contain;
+
+    border-radius:30px;
+
+    padding:12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #FFF8DC,
+            #F5DEB3
+        );
+
+    border:5px solid #D4AF37;
+
+    box-shadow:
+        0 0 0 5px #F4E4BC,
+        0 0 0 10px #D4AF37,
+        0 0 25px rgba(212,175,55,0.45),
+        0 15px 35px rgba(0,0,0,0.25);
+}
+
+#gallery{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+    margin-top:25px;
+}
+
+.thumbnail{
+
+    width:130px;
+
+    height:85px;
+
+    object-fit:cover;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    border:3px solid #D4AF37;
+
+    background:white;
+
+    transition:0.3s;
+}
+
+.thumbnail:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:
+        0 0 15px rgba(212,175,55,0.6);
+}
+
+.video-thumb{
+
+    width:130px;
+
+    height:85px;
+
+    border-radius:12px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #FF6B8A,
+            #E84A6A
+        );
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:35px;
+
+    cursor:pointer;
+
+    border:3px solid #D4AF37;
+
+    transition:0.3s;
+}
+
+.video-thumb:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:
+        0 0 15px rgba(212,175,55,0.6);
+}
+
+.info-box{
+
+    background:#FFF8F2;
+
+    color:#333;
+
+    margin-top:30px;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    text-align:left;
+
+    border:3px solid #D4AF37;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.15);
+}
+
+.info-box h2{
+
+    color:#E84A6A;
+
+    margin-bottom:15px;
+}
+
+.info-box ul{
+
+    padding-left:20px;
+}
+
+.info-box li{
+
+    margin-bottom:8px;
+}
+
+p{
+    line-height:1.7;
+}
+
+.contact-board{
+
+    position:fixed !important;
+
+    top:20px;
+
+    left:20px;
+
+    width:300px;
+
+    background:#FFF8F2;
+
+    color:#333;
+
+    border:3px solid #D4AF37;
+
+    border-radius:20px;
+
+    padding:20px;
+
+    text-align:left;
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,0.2);
+
+    z-index:99999;
+
+    overflow-wrap:break-word;
+}
+
+.contact-board h3{
+
+    text-align:center;
+
+    color:#E84A6A;
+
+    margin-bottom:15px;
+}
+
+.contact-item{
+
+    margin-bottom:15px;
+}
+
+.contact-item strong{
+
+    display:block;
+
+    margin-bottom:5px;
+
+    color:#5F7D46;
+}
+
+.contact-item p{
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    color:#333;
+
+    line-height:1.6;
+
+    word-wrap:break-word;
+
+    overflow-wrap:break-word;
+}
+
+.maps-button{
+
+    display:block;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    background:
+    linear-gradient(
+        135deg,
+        #FF6B8A,
+        #E84A6A
+    );
+
+    color:white;
+
+    padding:10px;
+
+    border-radius:10px;
+
+    font-weight:bold;
+
+    margin-top:10px;
+
+    transition:0.3s;
+}
+
+.maps-button:hover{
+
+    opacity:0.9;
+
+    transform:scale(1.03);
+}
+
+/* ========================= */
+/* EXTRA MEDIA */
+/* ========================= */
+
+.extra-media{
+
+    margin-top:40px;
+
+    background:#FFF8F2;
+
+    padding:30px;
+
+    border-radius:25px;
+
+    border:3px solid #D4AF37;
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,0.15);
+}
+
+.extra-media h2{
+
+    color:#E84A6A;
+
+    margin-bottom:20px;
+
+    text-align:center;
+}
+
+.extra-gallery{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:25px;
+}
+
+.extra-gallery img{
+
+    width:450px;
+
+    max-width:100%;
+
+    border-radius:20px;
+
+    border:4px solid #D4AF37;
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,0.15);
+
+    object-fit:cover;
+}
+
+.extra-video video{
+
+    width:100%;
+
+    max-height:600px;
+
+    border-radius:20px;
+
+    border:4px solid #D4AF37;
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,0.15);
+}
+
+@media(max-width:768px){
+
+    .extra-gallery{
+
+        flex-direction:column;
+
+        align-items:center;
+    }
+
+    .extra-gallery img{
+
+        width:100%;
+    }
+}
+
+.pool-info{
+
+    margin-top:25px;
+
+    background:#FFF8F2;
+
+    color:#333;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    text-align:left;
+
+    border:3px solid #D4AF37;
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,0.15);
+}
+
+.pool-info h3{
+
+    color:#E84A6A;
+
+    margin-bottom:15px;
+}
+
+.pool-info ul{
+
+    padding-left:20px;
+}
+
+.pool-info li{
+
+    margin-bottom:8px;
+}
+
+/* ========================= */
+/* MOBILE RESPONSIVE */
+/* ========================= */
+
+@media (max-width:768px){
+
+    body{
+
+        padding:20px;
+
+    }
+
+    .contact-board{
+
+        position:relative !important;
+
+        width:100%;
+
+        left:0;
+
+        top:0;
+
+        margin-bottom:30px;
+
+    }
+
+    .hotel-title h1{
+
+        font-size:45px;
+
+    }
+
+    .title-line{
+
+        width:90%;
+
+    }
+
+    button{
+
+        width:100%;
+
+        max-width:320px;
+
+    }
+
+    #viewer{
+
+        min-height:auto;
+
+    }
+
+    #viewer img,
+    #viewer video{
+
+        max-height:250px;
+
+        object-fit:contain;
+
+    }
+
+    .thumbnail,
+    .video-thumb{
+
+        width:90px;
+
+        height:65px;
+
+    }
+
+    .info-box{
+
+        padding:20px;
+
+    }
+
+    .extra-gallery{
+
+        flex-direction:column;
+
+        align-items:center;
+
+    }
+
+    .extra-gallery img{
+
+        width:100%;
+
+    }
+
+}

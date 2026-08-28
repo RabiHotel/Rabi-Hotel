@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rabi Hotel</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="contact-board">
+
+        <h3>Contact Hotel</h3>
+
+        <div class="contact-item">
+            <strong>📞 Nombor Phone</strong>
+            <p>0195484760</p>
+        </div>
+
+        <div class="contact-item">
+            <strong>📍 Alamat</strong>
+            <p>Lot 14 Kampung Kuala Rekang, Melawi, Bachok, Kelantan</p>
+        </div>
+
+        <a href="https://maps.app.goo.gl/y7DC78B1vj4nMQ7M6"
+           class="maps-button"
+           target="_blank">
+
+            🗺️ Google Maps
+
+        </a>
+
+    </div>
+
+    <div class="hotel-title">
+
+        <div class="title-line"></div>
+
+        <h1>✦ RABI HOTEL ✦</h1>
+
+        <div class="title-line"></div>
+
+    </div>
+
+    <!-- ========================= -->
+    <!-- PILIHAN UTAMA -->
+    <!-- ========================= -->
+
+    <div class="main-buttons">
+
+        <button onclick="showCategory('standard')">
+            Standard Room
+        </button>
+
+        <button onclick="showCategory('family')">
+            Family Pack
+        </button>
+
+    </div>
+
+    <!-- ========================= -->
+    <!-- PILIHAN STANDARD ROOM -->
+    <!-- ========================= -->
+
+    <div id="standard-options" class="hidden">
+
+        <h2>Pilih Standard Room</h2>
+
+        <button onclick="showRoom('rm70')">
+            RM70
+        </button>
+
+        <button onclick="showRoom('rm90')">
+            RM90
+        </button>
+
+        <button onclick="showRoom('rm120')">
+            RM120
+        </button>
+
+    </div>
+
+    <!-- ========================= -->
+    <!-- ROOM CONTAINER -->
+    <!-- ========================= -->
+
+    <div id="room-container" class="hidden">
+
+        <div id="viewer"></div>
+
+        <div id="gallery"></div>
+
+        <div class="info-box">
+
+            <h2 id="room-title"></h2>
+
+            <div id="room-info"></div>
+
+        </div>
+
+        <!-- ========================= -->
+        <!-- KOLAM MANDI -->
+        <!-- ========================= -->
+
+        <div class="extra-media">
+
+            <h2>🏊 Kolam Mandi</h2>
+
+            <div class="extra-gallery">
+
+                <img src="images/pool-1.jpg" alt="Kolam Mandi">
+
+                <img src="images/pool-2.jpg" alt="Kolam Mandi">
+
+            </div>
+
+            <div class="pool-info">
+
+                <h3>Maklumat Kolam Mandi</h3>
+
+                <p>
+                    Kolam mandi terletak bersebelahan dengan bangunan hotel dan boleh diakses dengan berjalan kaki. Terdapat kolam untuk dewasa dan juga kanak-kanak.
+                </p>
+
+                <br>
+
+                <ul>
+
+                    <li>✔ Kolam dibuka setiap hari</li>
+
+                    <li>✔ Semua tetamu hotel boleh menggunakan kolam</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
